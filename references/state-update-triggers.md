@@ -24,4 +24,6 @@ Write to `coaching_state.md` whenever:
 - **negotiate** receives an offer (add to Outcome Log with Result: offer)
 - **reflect** archives the coaching state (add Status: Archived header)
 - **Meta-check conversations** (record candidate's response and any coaching adjustment to Meta-Check Log)
+- **Any command with an existing profile**: When the candidate shares a lasting detail such as their location or willingness to relocate, update the relevant Profile field at the next save. Add the optional location field on first use. Keep a company’s requirements in its JD Analysis or Interview Loop. If a new detail conflicts with the profile, clarify before replacing it.
+- **analyze with an existing profile**: If the candidate describes work missing from the Storybank, offer to save it. On confirmation, update the matching story or add a new one in both the index and Story Details. Keep the candidate’s account separate from interviewer comments, leave missing results open, and let `debrief` handle Use Count.
 - **Any session where the candidate reveals coaching-relevant personal context** — preferences, emotional patterns, interview anxieties, scheduling preferences, etc. (add to Coaching Notes)

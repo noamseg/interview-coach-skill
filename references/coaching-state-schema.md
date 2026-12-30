@@ -8,6 +8,7 @@ Last updated: [date]
 
 ## Profile
 - Target role(s):
+- Location and work preferences (optional, as stated by the candidate):
 - Seniority band:
 - Track: Quick Prep / Full System
 - Feedback directness: [1-5]
