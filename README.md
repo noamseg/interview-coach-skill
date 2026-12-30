@@ -58,6 +58,19 @@ Say `kickoff`, share your resume, and you're being coached in under 2 minutes.
 
 ### Option 1: Claude Code (recommended)
 
+To install from the Claude Code marketplace, run these commands in Claude Code:
+
+```text
+/plugin marketplace add noamseg/interview-coach-skill
+/plugin install interview-coach@noamseg
+/reload-plugins
+```
+
+Open Claude Code in the folder where you want to keep `coaching_state.md` and ask
+the interview coach to run `kickoff`. Return to that folder for the next session.
+
+If you prefer a standalone copy, follow these steps instead.
+
 1. Clone the repo:
 
 ```bash

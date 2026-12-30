@@ -1,0 +1,8 @@
+{
+  "name": "interview-coach",
+  "version": "3.0.0",
+  "description": "Practice interviews, analyze transcripts, and prepare for a specific role.",
+  "author": { "name": "Noam Segal" },
+  "license": "MIT",
+  "skills": "./"
+}
