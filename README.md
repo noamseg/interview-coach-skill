@@ -309,6 +309,22 @@ Then paste the job description. Get:
 
 For multiple JDs: paste 2-5 and get batch triage with ranking, your market-validated sweet spot, and allocation recommendations.
 
+<details>
+<summary>Try batch triage with current US job descriptions</summary>
+
+If you don't have postings handy, this optional terminal example uses the free daily US feed from The [Jobs API](https://thejobsapi.com/). It needs `curl` and `jq`, with no API key. Change `engineer` to a title you want to compare.
+
+```bash
+curl -fsSG 'https://api.thejobsapi.com/v1/demo/jobs' \
+  --data-urlencode 'title=engineer' --data 'limit=5' |
+  jq -r '.jobs[] | select(.description_text | strings | length > 0) |
+    "## \(.title) — \(.organization)\n\(.url)\n\n\(.description_text)\n"'
+```
+
+Pick two to five relevant descriptions from the output and paste them after `decode`. Try asking, “Which requirements show up more than once, and which of my stories could I use for each?” If you get too few matches, try a broader title. The lookup sends only the title and result limit.
+
+</details>
+
 ### 9) Build your positioning statement
 
 ```text
