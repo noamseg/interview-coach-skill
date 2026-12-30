@@ -1,0 +1,12 @@
+{
+  "name": "noamseg",
+  "owner": { "name": "Noam Segal" },
+  "metadata": { "description": "Interview coaching skills by Noam Segal." },
+  "plugins": [
+    {
+      "name": "interview-coach",
+      "source": "./",
+      "description": "Practice interviews, analyze transcripts, and prepare for a specific role."
+    }
+  ]
+}
