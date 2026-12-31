@@ -193,7 +193,7 @@ Last updated: [date]
 
 [Multiple JD Analysis sections can exist — one per company+role]
 
-### Past JD Analyses (archived — when 10+ analyses exist, non-active decodes compress here)
+### Past JD Analyses (archived — when more than 10 full analyses exist, closed or declined roles move here)
 | Date | Company | Role | Fit Verdict |
 [rows — brief archive of decoded JDs the candidate didn't pursue]
 

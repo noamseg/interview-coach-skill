@@ -17,5 +17,7 @@ Check during `progress` or session start:
 
 Check during `progress` or session start:
 
-- When JD Analysis sections exceed 10 entries, archive analyses for roles the candidate chose not to pursue (no corresponding Interview Loop entry, or Loop status is Closed/Archived). Compress archived analyses into a `Past JD Analyses` summary section preserving only: company, role, fit verdict, date. Keep full analyses only for active/recent decodes.
+- Count all `## JD Analysis:` headings in the file, excluding rows in `Past JD Analyses`. With more than 10 full analyses, match each to its Interview Loop by company and role.
+- Archive closed or archived roles and roles the candidate explicitly passed on. Keep active and undecided roles in full. A missing loop alone doesn't mean the candidate passed.
+- For each eligible analysis, verify its date, company, role and fit verdict in `Past JD Analyses` before removing the full entry. Add any missing rows once. If the source or destination is truncated or the match is ambiguous, leave the entry intact.
 - Presentation Prep sections for completed interview rounds (corresponding Interview Loop round is past) can be compressed to 1-2 lines preserving: topic, framework used, key adjustment. Full sections only needed for upcoming or active presentations.
